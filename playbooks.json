@@ -1,0 +1,186 @@
+{
+  "phishing_click": {
+    "incident_type": "phishing_click",
+    "title": "Phishing Link Clicked - Response Guide",
+    "description": "You've clicked on a suspicious link. Let's secure your accounts step by step.",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Disconnect from the internet immediately",
+        "details": "If you're on Wi-Fi, turn it off. If you're on mobile data, turn it off. This prevents any malware from communicating with attackers.",
+        "reason": "Isolating your device stops potential data theft and malware communication."
+      },
+      {
+        "step": 2,
+        "action": "Do NOT enter any passwords or personal information",
+        "details": "If a login page appeared, close it immediately. Do not enter any credentials, even if it looks legitimate.",
+        "reason": "The page is likely designed to steal your login information."
+      },
+      {
+        "step": 3,
+        "action": "Change your passwords immediately",
+        "details": "Start with the account you think might be affected. Use a different device if possible. Create strong, unique passwords.",
+        "reason": "If credentials were compromised, changing passwords prevents unauthorized access."
+      },
+      {
+        "step": 4,
+        "action": "Enable two-factor authentication (2FA)",
+        "details": "Go to your account settings and enable 2FA for all important accounts (email, banking, social media).",
+        "reason": "2FA adds an extra layer of security even if your password is compromised."
+      },
+      {
+        "step": 5,
+        "action": "Check for suspicious activity",
+        "details": "Review your email, bank statements, and account activity logs for any unauthorized access or transactions.",
+        "reason": "Early detection of unauthorized access helps minimize damage."
+      },
+      {
+        "step": 6,
+        "action": "Run a full antivirus scan",
+        "details": "Use your device's built-in security tools or a trusted antivirus to scan for malware.",
+        "reason": "Phishing links can install malware that needs to be removed."
+      },
+      {
+        "step": 7,
+        "action": "Report the incident",
+        "details": "Report to your IT department, bank (if financial info was involved), and consider reporting to cybercrime authorities.",
+        "reason": "Reporting helps protect others and may assist in recovery."
+      }
+    ]
+  },
+  "credential_leak": {
+    "incident_type": "credential_leak",
+    "title": "Credentials Compromised - Response Guide",
+    "description": "You've shared or entered your credentials on a suspicious site. Let's secure your accounts immediately.",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Change the compromised password immediately",
+        "details": "Use a different device if possible. Create a strong, unique password that you haven't used before.",
+        "reason": "Changing the password prevents attackers from accessing your account."
+      },
+      {
+        "step": 2,
+        "action": "Check if you use this password elsewhere",
+        "details": "If you've reused this password on other accounts, change those passwords too. Use unique passwords for each account.",
+        "reason": "Password reuse means one breach can compromise multiple accounts."
+      },
+      {
+        "step": 3,
+        "action": "Enable two-factor authentication (2FA)",
+        "details": "Enable 2FA on the affected account and any other important accounts immediately.",
+        "reason": "2FA prevents access even if your password is known."
+      },
+      {
+        "step": 4,
+        "action": "Check account activity",
+        "details": "Review recent login activity, emails sent, files accessed, and any changes to account settings.",
+        "reason": "Identifying unauthorized activity early helps limit damage."
+      },
+      {
+        "step": 5,
+        "action": "Sign out of all devices",
+        "details": "Go to account settings and sign out of all active sessions. This forces attackers to re-authenticate.",
+        "reason": "If attackers are logged in, signing out revokes their access."
+      },
+      {
+        "step": 6,
+        "action": "Monitor for suspicious activity",
+        "details": "Watch for unusual emails, messages, or transactions. Set up account alerts if available.",
+        "reason": "Ongoing monitoring helps detect any remaining unauthorized access."
+      },
+      {
+        "step": 7,
+        "action": "Report to the service provider",
+        "details": "Contact the service (email provider, bank, etc.) and report the credential compromise.",
+        "reason": "Service providers can add extra security measures and monitor for abuse."
+      }
+    ]
+  },
+  "malware": {
+    "incident_type": "malware",
+    "title": "Malware Detected - Response Guide",
+    "description": "You've downloaded or installed something suspicious. Let's secure your device step by step.",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Disconnect from the internet immediately",
+        "details": "Turn off Wi-Fi and mobile data. This prevents malware from communicating with attackers or downloading more threats.",
+        "reason": "Isolating the device stops malware from spreading or stealing data."
+      },
+      {
+        "step": 2,
+        "action": "Do NOT restart your device yet",
+        "details": "Some malware activates on restart. We'll handle cleanup first.",
+        "reason": "Restarting might trigger malware or make removal harder."
+      },
+      {
+        "step": 3,
+        "action": "Run a full antivirus scan",
+        "details": "Use your device's built-in security tools or a trusted antivirus. Let it complete the full scan.",
+        "reason": "Antivirus can detect and remove most malware threats."
+      },
+      {
+        "step": 4,
+        "action": "Uninstall suspicious applications",
+        "details": "Go to your installed apps and remove anything you don't recognize or that was recently installed.",
+        "reason": "Removing suspicious apps eliminates potential malware sources."
+      },
+      {
+        "step": 5,
+        "action": "Change all important passwords",
+        "details": "Change passwords for email, banking, and other critical accounts from a different, clean device.",
+        "reason": "Malware may have stolen passwords or login credentials."
+      },
+      {
+        "step": 6,
+        "action": "Enable two-factor authentication",
+        "details": "Enable 2FA on all important accounts to add an extra security layer.",
+        "reason": "2FA protects accounts even if passwords are compromised."
+      },
+      {
+        "step": 7,
+        "action": "Check for unauthorized access",
+        "details": "Review account activity, bank statements, and email for any signs of unauthorized access.",
+        "reason": "Malware often steals credentials and accesses accounts."
+      },
+      {
+        "step": 8,
+        "action": "Consider professional help",
+        "details": "If the malware persists or you're unsure, contact IT support or a cybersecurity professional.",
+        "reason": "Some malware requires specialized removal tools and expertise."
+      }
+    ]
+  },
+  "panic_mode": {
+    "incident_type": "panic_mode",
+    "title": "Emergency Response - Critical Steps Only",
+    "description": "You're in emergency mode. We'll focus on the most critical steps to keep you safe right now.",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Stop everything immediately",
+        "details": "If you're on a suspicious website, close it. If you entered any information, stop now.",
+        "reason": "Stopping prevents further damage."
+      },
+      {
+        "step": 2,
+        "action": "Disconnect from internet",
+        "details": "Turn off Wi-Fi or mobile data. This stops attackers from accessing your device.",
+        "reason": "Isolating your device protects your information."
+      },
+      {
+        "step": 3,
+        "action": "Change passwords on a different device",
+        "details": "Use another device (phone, tablet) to change passwords for important accounts like email and banking.",
+        "reason": "Changing passwords prevents unauthorized access."
+      },
+      {
+        "step": 4,
+        "action": "Contact your bank if money is involved",
+        "details": "If you lost money or shared banking details, call your bank immediately. They can freeze your account.",
+        "reason": "Quick action can prevent further financial loss."
+      }
+    ]
+  }
+}

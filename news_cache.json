@@ -1,0 +1,338 @@
+{
+  "timestamp": "2026-01-08T16:13:09.329550",
+  "news": [
+    {
+      "title": "This new malware campaign is stealing chat logs via Chrome extensions",
+      "link": "https://www.techradar.com/pro/security/this-new-malware-campaign-is-stealing-chat-logs-via-chrome-extensions",
+      "description": "Two extensions were found exfiltrating all AI prompts.",
+      "source": "TechRadar",
+      "type": "news",
+      "published": "2026-01-07T10:33:45+00:00",
+      "published_timestamp": 1767782025.0
+    },
+    {
+      "title": "Hackers Claim to Disconnect Brightspeed Customers After Breach",
+      "link": "https://www.infosecurity-magazine.com/news/hackers-disconnect-brightspeed/",
+      "description": "A hacking collective claims it has disconnected customers of US ISP Brightspeed",
+      "source": "Infosecurity Magazine",
+      "type": "alerts",
+      "published": "2026-01-07T10:30:00+00:00",
+      "published_timestamp": 1767781800.0
+    },
+    {
+      "title": "China Readies Its Favorite Trade War Weapon For Japan Feud",
+      "link": "https://financialpost.com/pmn/business-pmn/china-readies-its-favorite-trade-war-weapon-for-japan-feud",
+      "description": "China’s warning to Japan that it could choke off supplies of rare earths, its favorite weapon in trade conflicts, targets a persistent vulnerability among Japanese manufacturers after more than a deca",
+      "source": "Financial Post",
+      "type": "alerts",
+      "published": "2026-01-07T10:06:50+00:00",
+      "published_timestamp": 1767780410.0
+    },
+    {
+      "title": "Crypto Hardware Wallet Maker Ledger Impacted by Third-Party Data Breach",
+      "link": "https://gizmodo.com/crypto-hardware-wallet-maker-ledger-impacted-by-third-party-data-breach-2000706407",
+      "description": "Crypto wasn't stolen this time, but data was leaked with the potential to lead to thefts later on.",
+      "source": "Gizmodo.com",
+      "type": "alerts",
+      "published": "2026-01-07T10:00:21+00:00",
+      "published_timestamp": 1767780021.0
+    },
+    {
+      "title": "Samsung Magician SSD software ‘High Severity’ vulnerability patched — upgrade to the newest v9.0.0 to prevent potential DLL hijacking and privilege escalation",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/samsung-magician-ssd-software-high-severity-vulnerability-patched-upgrade-to-the-newest-v9-0-0-to-prevent-potential-dll-hijacking-and-privilege-escalation",
+      "description": "Samsung has published a security advisory after a high-severity vulnerability was discovered in its Magician SSD management software on Windows.",
+      "source": "Tom's Hardware UK",
+      "type": "alerts",
+      "published": "2026-01-07T10:00:00+00:00",
+      "published_timestamp": 1767780000.0
+    },
+    {
+      "title": "6 networking resolutions for 2026",
+      "link": "https://www.techtarget.com/searchnetworking/opinion/networking-resolutions-for-2026",
+      "description": "As 2026 begins, leaders must rethink enterprise networking to meet AI and ROI demands. Focus areas include AI-ready infrastructure, automation, and network and security alignment.",
+      "source": "Techtarget.com",
+      "type": "news",
+      "published": "2026-01-07T10:00:00+00:00",
+      "published_timestamp": 1767780000.0
+    },
+    {
+      "title": "Hackers actively exploit critical RCE flaw in legacy D-Link DSL routers",
+      "link": "https://securityaffairs.com/186616/hacking/hackers-actively-exploit-critical-rce-flaw-in-legacy-d-link-dsl-routers.html",
+      "description": "Attackers are exploiting a critical flaw (CVE-2026-0625) in old D-Link DSL routers that allows remote command execution. Threat actors are actively exploiting a critical RCE flaw, tracked as CVE-2026-",
+      "source": "Securityaffairs.com",
+      "type": "alerts",
+      "published": "2026-01-07T09:52:04+00:00",
+      "published_timestamp": 1767779524.0
+    },
+    {
+      "title": "MFA Failure Enables Infostealer Breach At 50 Enterprises",
+      "link": "https://www.infosecurity-magazine.com/news/mfa-failure-infostealer-breach-50/",
+      "description": "Threat actor “Zestix” was able to breach around 50 firms using infostealers because they lacked multi-factor authentication",
+      "source": "Infosecurity Magazine",
+      "type": "alerts",
+      "published": "2026-01-07T09:45:00+00:00",
+      "published_timestamp": 1767779100.0
+    },
+    {
+      "title": "Microsoft Warns Misconfigured Email Routing Can Enable Internal Domain Phishing",
+      "link": "https://thehackernews.com/2026/01/microsoft-warns-misconfigured-email.html",
+      "description": "Threat actors engaging in phishing attacks are exploiting routing scenarios and misconfigured spoof protections to impersonate organizations' domains and distribute emails that appear as if they have ",
+      "source": "Internet",
+      "type": "alerts",
+      "published": "2026-01-07T09:42:00+00:00",
+      "published_timestamp": 1767778920.0
+    },
+    {
+      "title": "Inside the Chip: Rethinking Cybersecurity from the Ground Up",
+      "link": "https://www.infosecurity-magazine.com/blogs/inside-the-chip-cybersecurity/",
+      "description": "Traditional defenses are no longer enough. As cyber threats burrow deeper into firmware and hardware, true protection must start at the source. This article explores a shift toward Hardware Root of Tr",
+      "source": "Infosecurity Magazine",
+      "type": "news",
+      "published": "2026-01-07T09:40:00+00:00",
+      "published_timestamp": 1767778800.0
+    },
+    {
+      "title": "A phishing campaign with QR codes rendered using an HTML table, (Wed, Jan 7th)",
+      "link": "https://isc.sans.edu/diary/32606",
+      "description": "Malicious use of QR codes has long been ubiquitous, both in the real world as well as in electronic communication. This is hardly surprising given that a scan of a QR code can lead one to a phishing p",
+      "source": "Sans.edu",
+      "type": "news",
+      "published": "2026-01-07T09:32:26+00:00",
+      "published_timestamp": 1767778346.0
+    },
+    {
+      "title": "CCP paired Taiwan drills with cyberattacks, cognitive warfare: NSB",
+      "link": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260106-cna03.htm",
+      "description": "Taiwan's National Security Bureau (NSB) said that between Dec. 29 and Jan. 2 the Chinese Communist Party (CCP) paired military drills against Taiwan with information operations and cyberattacks, sprea",
+      "source": "Globalsecurity.org",
+      "type": "alerts",
+      "published": "2026-01-07T09:17:11+00:00",
+      "published_timestamp": 1767777431.0
+    },
+    {
+      "title": "Ensign InfoSecurity Maintains Top 10 Global Managed Security Service Providers (MSSP) Ranking; Remains Asia Pacific’s Leading MSSP for the Fourth Year",
+      "link": "https://www.thehindubusinessline.com/brandhub/pr-release/ensigninfosecurity-maintains-top-10-global-managed-security-service-providers-mssp-ranking-remains-asia-pacifics-leading-mssp-for-the-fourth-year/article70481135.ece",
+      "description": "Ensign InfoSecurity Maintains Top 10 Global Managed Security Service Providers (MSSP) Ranking; Remains Asia Pacific’s Leading MSSP for the Fourth Year",
+      "source": "BusinessLine",
+      "type": "news",
+      "published": "2026-01-07T09:09:18+00:00",
+      "published_timestamp": 1767776958.0
+    },
+    {
+      "title": "SQL Slammer lesson: A Computer Weekly Downtime Upload podcast",
+      "link": "https://www.computerweekly.com/podcast/SQL-Slammer-lesson-A-Computer-Weekly-Downtime-Upload-podcast",
+      "description": "We speak to the head of the Microsoft Security Response Center about how the company works with the industry to get systems patched quickly",
+      "source": "ComputerWeekly.com",
+      "type": "news",
+      "published": "2026-01-07T08:57:00+00:00",
+      "published_timestamp": 1767776220.0
+    },
+    {
+      "title": "VSCodeベースの開発環境に脆弱性、マルウェア感染を導く恐れ",
+      "link": "https://news.mynavi.jp/techplus/article/20260107-3931954/",
+      "description": "Koi Securityは1月6日(現地時間)、「How We Prevented Cursor, Windsurf & Google Antigravity from Recommending Malware」において、Visual Studio Codeから派生した統合開発環境(IDE: Integrated Development Environment)のCursor、Windsurf、G",
+      "source": "Mynavi.jp",
+      "type": "news",
+      "published": "2026-01-07T08:48:25+00:00",
+      "published_timestamp": 1767775705.0
+    },
+    {
+      "title": "Ensign InfoSecurity Maintains Top 10 Global Managed Security Service Providers (MSSP) Ranking",
+      "link": "https://en.antaranews.com/news/398841/ensign-infosecurity-maintains-top-10-global-managed-security-service-providers-mssp-ranking",
+      "description": "Ensign InfoSecurity, Asia Pacific&#39;s largest pure-play cybersecurity services provider, has once again been recognised in the 2025 MSSP Alert Top 250 ...",
+      "source": "Antaranews.com",
+      "type": "alerts",
+      "published": "2026-01-07T08:42:45+00:00",
+      "published_timestamp": 1767775365.0
+    },
+    {
+      "title": "Google releases January Android Security Bulletin, but Pixel users are still waiting for bug fixes",
+      "link": "https://www.androidauthority.com/android-security-bulletin-but-no-pixel-update-3630279/",
+      "description": "Especially the ones added after the December update.",
+      "source": "Android Authority",
+      "type": "news",
+      "published": "2026-01-07T08:18:08+00:00",
+      "published_timestamp": 1767773888.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-15224: libssh key passphrase bypass without agent set",
+      "link": "https://seclists.org/oss-sec/2026/q1/36",
+      "description": "Posted by Daniel Stenberg on Jan 07libssh key passphrase bypass without agent set\n==============================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://c",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T08:01:33+00:00",
+      "published_timestamp": 1767772893.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-15079: libssh global knownhost override",
+      "link": "https://seclists.org/oss-sec/2026/q1/35",
+      "description": "Posted by Daniel Stenberg on Jan 06libssh global knownhost override\n================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://curl.se/docs/CVE-2025-15079.h",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T07:48:21+00:00",
+      "published_timestamp": 1767772101.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-14819: OpenSSL partial chain store policy bypass",
+      "link": "https://seclists.org/oss-sec/2026/q1/34",
+      "description": "Posted by Daniel Stenberg on Jan 06OpenSSL partial chain store policy bypass\n=========================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://curl.se/doc",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T07:35:07+00:00",
+      "published_timestamp": 1767771307.0
+    },
+    {
+      "title": "Use of bank account in several cyber fraud cases: Mumbai court denies bail to chemistry student, says cannot consider ‘innocent mistake’",
+      "link": "https://indianexpress.com/article/legal-news/use-bank-account-several-cyber-fraud-cases-mumbai-court-denies-bail-student-10459644/",
+      "description": "A sessions court in Mumbai noted that the student’s account had received Rs 23,900 as part of a cyber fraud involving Rs 12 lakh.",
+      "source": "The Indian Express",
+      "type": "news",
+      "published": "2026-01-07T07:34:02+00:00",
+      "published_timestamp": 1767771242.0
+    },
+    {
+      "title": "Hexnode XDR unifies detection, investigation, and response in one platform",
+      "link": "https://www.helpnetsecurity.com/2026/01/07/hexnode-xdr-unifies-detection-investigation-and-response-in-one-platform/",
+      "description": "Hexnode has launched Hexnode XDR, its new extended detection and response platform, taking an important step toward making enterprise-level security more accessible for IT teams of all sizes. The plat",
+      "source": "Help Net Security",
+      "type": "news",
+      "published": "2026-01-07T07:33:45+00:00",
+      "published_timestamp": 1767771225.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-14524: bearer token leak on cross-protocol redirect",
+      "link": "https://seclists.org/oss-sec/2026/q1/33",
+      "description": "Posted by Daniel Stenberg on Jan 06bearer token leak on cross-protocol redirect\n============================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://curl.",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T07:21:41+00:00",
+      "published_timestamp": 1767770501.0
+    },
+    {
+      "title": "What do the dancing bears symbolize?",
+      "link": "https://www.lifesciencesworld.com/what-do-the-dancing-bears-symbolize/",
+      "description": "What do the dancing bears symbolize? Unveiling the Meaning Behind a Controversial Image Dancing bears symbolize, in a deeply troubling way, the exploitation and cruelty inflicted upon animals for huma",
+      "source": "Lifesciencesworld.com",
+      "type": "news",
+      "published": "2026-01-07T07:20:05+00:00",
+      "published_timestamp": 1767770405.0
+    },
+    {
+      "title": "Thales Powers CES*-Winning Post-Quantum Chip From Samsung Electronics",
+      "link": "https://financialpost.com/pmn/business-wire-news-releases-pmn/thales-powers-ces-winning-post-quantum-chip-from-samsung-electronics",
+      "description": "*Consumer Electronics Show, January 6-9, Las Vegas, NV, USA Thales’ secure operating system (OS) supports Samsung’s security chip, winner of the CES 2026 ‘Best Cybersecurity Innovation’ Award. The chi",
+      "source": "Financial Post",
+      "type": "news",
+      "published": "2026-01-07T07:17:30+00:00",
+      "published_timestamp": 1767770250.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-14017: broken TLS options for threaded LDAPS",
+      "link": "https://seclists.org/oss-sec/2026/q1/32",
+      "description": "Posted by Daniel Stenberg on Jan 06broken TLS options for threaded LDAPS\n=====================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://curl.se/docs/CVE-20",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T07:13:14+00:00",
+      "published_timestamp": 1767769994.0
+    },
+    {
+      "title": "[ADVISORY] curl CVE-2025-13034: No QUIC certificate pinning with GnuTLS",
+      "link": "https://seclists.org/oss-sec/2026/q1/31",
+      "description": "Posted by Daniel Stenberg on Jan 06No QUIC certificate pinning with GnuTLS\n=======================================\n\nProject curl Security Advisory, January 7 2026 -\n[Permalink](https://curl.se/docs/CV",
+      "source": "Seclists.org",
+      "type": "alerts",
+      "published": "2026-01-07T07:11:00+00:00",
+      "published_timestamp": 1767769860.0
+    },
+    {
+      "title": "Softweb acquires 51% of Alphabit Cybersecurity’s shares",
+      "link": "https://www.naftemporiki.gr/english/2055297/softweb-acquires-51-of-alphabit-cybersecuritys-shares/",
+      "description": "Softweb Adaptive I.T. Solutions has reached an agreement to acquire 51% of the shares of Alphabit Cybersecurity, a dynamically developing company in the cybersecurity sector, which provides specialize",
+      "source": "Naftemporiki.gr",
+      "type": "news",
+      "published": "2026-01-07T07:08:26+00:00",
+      "published_timestamp": 1767769706.0
+    },
+    {
+      "title": "Israel’s continued attacks on Lebanon could derail Hezbollah disarmament",
+      "link": "https://www.aljazeera.com/features/2026/1/7/israels-continued-attacks-on-lebanon-could-derail-hezbollah-disarmament",
+      "description": "Analysts believe Hezbollah will not accept the disarmament's second phase as long as Israel continues attacking Lebanon.",
+      "source": "Al Jazeera English",
+      "type": "alerts",
+      "published": "2026-01-07T07:05:11+00:00",
+      "published_timestamp": 1767769511.0
+    },
+    {
+      "title": "Endangered gharial rescued from fishing net in Chitwan as threats to river habitat persist",
+      "link": "https://english.khabarhub.com/2026/07/514820/",
+      "description": "CHITWAN: A critically endangered gharial crocodile, estimated to be around 10 years old, was rescued from a fishing net in the Budhi Rapti River near Chitrasari Bridge in Ratnanagar Municipality-8, Ch",
+      "source": "Khabarhub.com",
+      "type": "alerts",
+      "published": "2026-01-07T06:45:25+00:00",
+      "published_timestamp": 1767768325.0
+    },
+    {
+      "title": "How ChatGPT alert helped Bengaluru retiree avert further losses in ₹67.1 lakh fake IPO ‘scam’",
+      "link": "https://indianexpress.com/article/cities/bangalore/chatgpt-alert-bengaluru-retiree-avert-losses-fake-ipo-scam-10459701/",
+      "description": "According to FIR, persons posing as representatives of IIFL Wealth Management approached the victim, a resident of Binnypet, in November under the promise of facilitating “pre-IPO allotments in sizabl",
+      "source": "The Indian Express",
+      "type": "alerts",
+      "published": "2026-01-07T06:21:35+00:00",
+      "published_timestamp": 1767766895.0
+    },
+    {
+      "title": "Redis Security Best Practices for Production Systems",
+      "link": "https://www.c-sharpcorner.com/article/redis-security-best-practices-for-production-systems2/",
+      "description": "A practical, human-written guide to securing Redis in production systems. Learn the most common Redis security mistakes, real-world Redis attack scenarios, and how experienced teams lock Redis down sa",
+      "source": "C-sharpcorner.com",
+      "type": "alerts",
+      "published": "2026-01-07T06:08:49+00:00",
+      "published_timestamp": 1767766129.0
+    },
+    {
+      "title": "Left-wing extremists plunge tens of thousands into cold and darkness in Berlin winter terror attack",
+      "link": "https://www.naturalnews.com/2026-01-07-left-extremists-thousands-cold-berlin-terror-attack.html",
+      "description": "Far-left extremists sabotaged a power bridge in Berlin, cutting electricity to tens of thousands. The attack created a life-threatening humanitarian crisis during a winter freeze. Officials have conde",
+      "source": "Naturalnews.com",
+      "type": "alerts",
+      "published": "2026-01-07T06:00:00+00:00",
+      "published_timestamp": 1767765600.0
+    },
+    {
+      "title": "Pakistan blocks global VPNs, mandates state surveillance backdoors in digital crackdown",
+      "link": "https://www.naturalnews.com/2026-01-07-pakistan-blocks-vpns-mandates-surveillance-backdoors.html",
+      "description": "Pakistan blocks major global VPN services to enable state surveillance. A new licensing regime mandates backdoor access for security agencies. The move is widely condemned as censorship that will crip",
+      "source": "Naturalnews.com",
+      "type": "news",
+      "published": "2026-01-07T06:00:00+00:00",
+      "published_timestamp": 1767765600.0
+    },
+    {
+      "title": "Gen AI data violations more than double",
+      "link": "https://www.helpnetsecurity.com/2026/01/07/gen-ai-data-violations-2026/",
+      "description": "Security teams track activity that moves well beyond traditional SaaS platforms, with employees interacting daily with generative AI tools, personal cloud services, and automated systems that exchange",
+      "source": "Help Net Security",
+      "type": "news",
+      "published": "2026-01-07T05:30:25+00:00",
+      "published_timestamp": 1767763825.0
+    },
+    {
+      "title": "French and UK ‘military hubs’ on Ukrainian soil are central plank to proposed Paris peace plan",
+      "link": "https://www.independent.ie/world-news/europe/french-and-uk-military-hubs-on-ukrainian-soil-are-central-plank-to-proposed-paris-peace-plan/a976792078.html",
+      "description": "US president Donald Trump’s administration will agree to support Ukraine in the event of a future Russian attack, according to a draft statement being negotiated by Kyiv’s top allies.",
+      "source": "Independent.ie",
+      "type": "alerts",
+      "published": "2026-01-07T05:30:00+00:00",
+      "published_timestamp": 1767763800.0
+    },
+    {
+      "title": "The ally Europe feared losing is now the one it fears",
+      "link": "https://biztoc.com/x/68182cce4096a3d0",
+      "description": "Trump’s Greenland gambit has exposed Europe’s deepest vulnerability: its dependence on an ally that now poses the most explicit threat to its security",
+      "source": "Biztoc.com",
+      "type": "news",
+      "published": "2026-01-07T05:21:10+00:00",
+      "published_timestamp": 1767763270.0
+    }
+  ]
+}
