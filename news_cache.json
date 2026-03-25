@@ -1,0 +1,266 @@
+{
+  "timestamp": "2026-01-09T12:27:09.889765",
+  "news": [
+    {
+      "title": "Researchers detail Bluetooth headphone attack that can hijack smartphones",
+      "link": "https://www.itnews.com.au/news/researchers-detail-bluetooth-headphone-attack-that-can-hijack-smartphones-622834",
+      "description": "Wired cans the safest to use.",
+      "source": "iTnews",
+      "type": "alerts",
+      "published": "2026-01-08T06:38:07+00:00",
+      "published_timestamp": 1767854287.0
+    },
+    {
+      "title": "StackRox: Open-source Kubernetes security platform",
+      "link": "https://www.helpnetsecurity.com/2026/01/08/stackrox-kubernetes-security-platform-open-source/",
+      "description": "Security teams spend a lot of time stitching together checks across container images, running workloads, and deployment pipelines. The work often happens under time pressure, with engineers trying to ",
+      "source": "Help Net Security",
+      "type": "news",
+      "published": "2026-01-08T06:30:34+00:00",
+      "published_timestamp": 1767853834.0
+    },
+    {
+      "title": "Data stolen in Kensington and Chelsea cyber attack",
+      "link": "https://www.bbc.com/news/articles/ce3knggd1lwo",
+      "description": "The council warns households that criminals can use the information to make scams seem legitimate.",
+      "source": "BBC News",
+      "type": "alerts",
+      "published": "2026-01-08T06:13:42+00:00",
+      "published_timestamp": 1767852822.0
+    },
+    {
+      "title": "America’s new era of energy imperialism is about more than oil",
+      "link": "https://www.theverge.com/report/857978/trump-venezuela-greenland-oil-mineral-energy-imperialism",
+      "description": "President Donald Trump has no shame in admitting what he wants to get out of attacking Venezuela and threatening other energy resource-rich nations. \"We're gonna get the oil flowing the way it should ",
+      "source": "The Verge",
+      "type": "alerts",
+      "published": "2026-01-08T06:10:43+00:00",
+      "published_timestamp": 1767852643.0
+    },
+    {
+      "title": "Newton Emerson: UK and Ireland are both being reminded of their fragility. This should bring them closer",
+      "link": "https://www.irishtimes.com/opinion/2026/01/08/newton-emerson-uk-and-ireland-are-both-being-reminded-of-their-fragility-this-should-bring-them-closer/",
+      "description": "North and south share several specialisms, especially on cyber security. Could this be an area of co-operation across the Border and the Irish Sea?",
+      "source": "The Irish Times",
+      "type": "news",
+      "published": "2026-01-08T06:00:01+00:00",
+      "published_timestamp": 1767852001.0
+    },
+    {
+      "title": "Constituent service or compromise? Explosive tape puts AG at center of historic fraud scandal",
+      "link": "https://www.naturalnews.com/2026-01-08-tape-puts-ag-center-of-fraud-scandal.html",
+      "description": "Leaked audio from December 2021 captures Minnesota Attorney General Keith Ellison pledging support to a group that included individuals later convicted in the massive “Feeding Our Future” fraud case. ",
+      "source": "Naturalnews.com",
+      "type": "news",
+      "published": "2026-01-08T06:00:00+00:00",
+      "published_timestamp": 1767852000.0
+    },
+    {
+      "title": "Constitutional lawyer warns Canadians against “apathy” as Ottawa expands online speech laws",
+      "link": "https://www.naturalnews.com/2026-01-08-lawyer-warns-against-apathy-ottawa-speech-laws.html",
+      "description": "Constitutional lawyer John Carpay warns that expanding federal regulation of online speech threatens Canadians’ free expression and privacy, arguing public apathy could allow freedoms to erode. Carpay",
+      "source": "Naturalnews.com",
+      "type": "news",
+      "published": "2026-01-08T06:00:00+00:00",
+      "published_timestamp": 1767852000.0
+    },
+    {
+      "title": "Why Manage My Health data breach is ‘dire’, and patients deserve better – Keith Ng",
+      "link": "https://www.nzherald.co.nz/nz/why-manage-my-health-data-breach-is-dire-and-patients-deserve-better-keith-ng/premium/3ZCSNMK3X5EHBPKFZK4PJW5URU/",
+      "description": "OPINION: I don't envy the company, but it should never have been in this position.",
+      "source": "New Zealand Herald",
+      "type": "alerts",
+      "published": "2026-01-08T05:42:26+00:00",
+      "published_timestamp": 1767850946.0
+    },
+    {
+      "title": "Alleged scam kingpin Chen Zhi extradited to China after Cambodia arrest - The Guardian",
+      "link": "https://slashdot.org/firehose.pl?op=view&amp;id=180545939",
+      "description": "Alleged scam kingpin Chen Zhi extradited to China after Cambodia arrestThe Guardian Chen Zhi: Alleged cybercrime kingpin arrested and extradited to China, Cambodia saysCNN Man Accused of Stealing Bill",
+      "source": "Slashdot.org",
+      "type": "news",
+      "published": "2026-01-08T05:32:38+00:00",
+      "published_timestamp": 1767850358.0
+    },
+    {
+      "title": "Passwords are where PCI DSS compliance often breaks down",
+      "link": "https://www.helpnetsecurity.com/2026/01/08/passwords-pci-dds-compliance/",
+      "description": "Most PCI DSS failures do not start with malware or a targeted attack. They start with everyday behavior. Reused passwords. Credentials stored in spreadsheets. Shared logins are passed around during bu",
+      "source": "Help Net Security",
+      "type": "alerts",
+      "published": "2026-01-08T05:30:26+00:00",
+      "published_timestamp": 1767850226.0
+    },
+    {
+      "title": "authID and TurboCheck Selected by Global Workforce Solutions Provider to Address the Surge of Employment Identity Fraud",
+      "link": "https://www.globenewswire.com/news-release/2026/01/08/3215035/0/en/authID-and-TurboCheck-Selected-by-Global-Workforce-Solutions-Provider-to-Address-the-Surge-of-Employment-Identity-Fraud.html",
+      "description": "New global customer win underscores authID’s growing leadership in workforce verification and the urgent need for deepfake-resistant identity proofing in hiring",
+      "source": "GlobeNewswire",
+      "type": "alerts",
+      "published": "2026-01-08T05:30:00+00:00",
+      "published_timestamp": 1767850200.0
+    },
+    {
+      "title": "CISA Flags Microsoft Office and HPE OneView Bugs as Actively Exploited",
+      "link": "https://thehackernews.com/2026/01/cisa-flags-microsoft-office-and-hpe.html",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added two security flaws impacting Microsoft Office and Hewlett Packard Enterprise (HPE) OneView to its Known Exploited Vu",
+      "source": "Internet",
+      "type": "news",
+      "published": "2026-01-08T04:52:00+00:00",
+      "published_timestamp": 1767847920.0
+    },
+    {
+      "title": "Patients ask GPs for info on health records after Manage My Health security breach",
+      "link": "https://www.rnz.co.nz/news/national/583535/patients-ask-gps-for-info-on-health-records-after-manage-my-health-security-breach",
+      "description": "Manage My Health was due to begin informing affected patients on Thursday and meanwhile has referred people to its website for more information.",
+      "source": "RNZ",
+      "type": "alerts",
+      "published": "2026-01-08T04:47:53+00:00",
+      "published_timestamp": 1767847673.0
+    },
+    {
+      "title": "Jaguar Land Rover Sales Decline After Cyberattack",
+      "link": "https://www.techworm.net/2026/01/jaguar-land-rover-sales-decline-after-cyberattack.html",
+      "description": "Jaguar Land Rover (JLR) has reported a sharp fall in vehicle sales after a major cyberattack severely disrupted its production and global supply chain for",
+      "source": "Techworm",
+      "type": "alerts",
+      "published": "2026-01-08T04:44:36+00:00",
+      "published_timestamp": 1767847476.0
+    },
+    {
+      "title": "Will a bear attack a horse?",
+      "link": "https://www.lifesciencesworld.com/will-a-bear-attack-a-horse/",
+      "description": "Will a Bear Attack a Horse? The Real Story The answer is complex, but generally, bearsrarely attack horses, unless the horse is perceived as prey or a threat, or the bear is starving. The likelihood o",
+      "source": "Lifesciencesworld.com",
+      "type": "alerts",
+      "published": "2026-01-08T04:27:02+00:00",
+      "published_timestamp": 1767846422.0
+    },
+    {
+      "title": "‘As a Gen Z, I stopped sharing my life online, and felt free again’",
+      "link": "https://indianexpress.com/article/lifestyle/as-a-gen-z-i-stopped-sharing-my-life-online-and-felt-free-again-10451274/",
+      "description": "Many young Indians are pulling back from social media, not out of disconnection, but to reclaim control, mental peace, and autonomy. From fear of judgement to digital burnout, privacy is emerging as a",
+      "source": "The Indian Express",
+      "type": "news",
+      "published": "2026-01-08T03:58:13+00:00",
+      "published_timestamp": 1767844693.0
+    },
+    {
+      "title": "Chris Redd Opens Up About “Pill Issues” He Had During ‘SNL’, Admits He Sold To Castmates",
+      "link": "http://deadline.com/2026/01/chris-redd-pill-issues-snl-sold-castmates-1236675809/",
+      "description": "Nearly four years after his Saturday Night Live exit, Chris Redd is opening up about his behind-the-scenes mental health journey. The comedian said he’s “leading with a lot more vulnerability and open",
+      "source": "Deadline",
+      "type": "news",
+      "published": "2026-01-08T02:07:52+00:00",
+      "published_timestamp": 1767838072.0
+    },
+    {
+      "title": "Berlin outage highlights German vulnerability to sabotage - BBC",
+      "link": "https://slashdot.org/firehose.pl?op=view&amp;id=180545349",
+      "description": "Berlin outage highlights German vulnerability to sabotageBBC ‘How is it possible?’: Berliners demand answers after sabotage causes blackoutThe Guardian Thousands of Berliners lost power for days after",
+      "source": "Slashdot.org",
+      "type": "news",
+      "published": "2026-01-08T01:52:13+00:00",
+      "published_timestamp": 1767837133.0
+    },
+    {
+      "title": "Cambodia extradites alleged scam kingpin Chen Zhi to China",
+      "link": "https://abcnews.go.com/Business/wireStory/cambodia-extradites-alleged-scam-kingpin-chen-zhi-china-129000628",
+      "description": "Cambodia’s government has arrested and extradited prominent tycoon Chen Zhi to China",
+      "source": "ABC News",
+      "type": "news",
+      "published": "2026-01-08T01:39:58+00:00",
+      "published_timestamp": 1767836398.0
+    },
+    {
+      "title": "Patients fret as ManageMyHealth data breach drama plays out",
+      "link": "https://www.itnews.com.au/news/patients-fret-as-managemyhealth-data-breach-drama-plays-out-622833",
+      "description": "Government steps in with official review of incident.",
+      "source": "iTnews",
+      "type": "alerts",
+      "published": "2026-01-08T01:35:19+00:00",
+      "published_timestamp": 1767836119.0
+    },
+    {
+      "title": "China hacks US Congressional Committee email systems as part of Salt Typhoon espionage: FT",
+      "link": "https://cryptobriefing.com/china-hacks-us-congressional-email-systems-salt-typhoon-espionage-ft/",
+      "description": "This breach could strain US-China relations further, impacting diplomatic efforts and increasing cybersecurity tensions globally.\nThe post China hacks US Congressional Committee email systems as part ",
+      "source": "Crypto Briefing",
+      "type": "alerts",
+      "published": "2026-01-08T01:18:15+00:00",
+      "published_timestamp": 1767835095.0
+    },
+    {
+      "title": "GitLab Multiple Vulnerabilities",
+      "link": "https://www.hkcert.org/security-bulletin/gitlab-multiple-vulnerabilities_20260108",
+      "description": "Multiple vulnerabilities were identified in GitLab. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, sensitive information di",
+      "source": "Hkcert.org",
+      "type": "alerts",
+      "published": "2026-01-08T01:00:00+00:00",
+      "published_timestamp": 1767834000.0
+    },
+    {
+      "title": "Cambodia extradites alleged scam kingpin Chen Zhi to China",
+      "link": "https://financialpost.com/pmn/cambodia-extradites-alleged-scam-kingpin-chen-zhi-to-china",
+      "description": "PHNOM PENH, Cambodia (AP) — Cambodia’s government announced Wednesday it has arrested and extradited to China a prominent tycoon who allegedly led a huge online scam operation and was wanted by U.S. a",
+      "source": "Financial Post",
+      "type": "news",
+      "published": "2026-01-08T00:48:09+00:00",
+      "published_timestamp": 1767833289.0
+    },
+    {
+      "title": "Why do opossums scream at night?",
+      "link": "https://www.lifesciencesworld.com/why-do-opossums-scream-at-night/",
+      "description": "Why Do Opossums Scream at Night? Decoding the Nocturnal Shrieks Opossums scream at night as a defense mechanism, primarily when they feel threatened, startled, or are protecting their young; it is not",
+      "source": "Lifesciencesworld.com",
+      "type": "news",
+      "published": "2026-01-08T00:33:28+00:00",
+      "published_timestamp": 1767832408.0
+    },
+    {
+      "title": "Best RFID Wallet Consumer Search Analysis January 2026: CardShield Carbon Fiber Wallet Examined as RFID-Blocking Technology Adoption Accelerates",
+      "link": "https://www.globenewswire.com/news-release/2026/01/08/3215000/0/en/Best-RFID-Wallet-Consumer-Search-Analysis-January-2026-CardShield-Carbon-Fiber-Wallet-Examined-as-RFID-Blocking-Technology-Adoption-Accelerates.html",
+      "description": "Consumer search analysis examines CardShield carbon fiber RFID-blocking wallet specifications as contactless payment security awareness grows....",
+      "source": "GlobeNewswire",
+      "type": "news",
+      "published": "2026-01-08T00:32:00+00:00",
+      "published_timestamp": 1767832320.0
+    },
+    {
+      "title": "Does the green dot mean your camera is on?",
+      "link": "https://www.lifesciencesworld.com/does-the-green-dot-mean-your-camera-is-on/",
+      "description": "Does the Green Dot Mean Your Camera is On? Unraveling Privacy Indicators Does the green dot mean your camera is on? Yes, generally speaking, a green dot on your smartphone or computer screen typically",
+      "source": "Lifesciencesworld.com",
+      "type": "news",
+      "published": "2026-01-08T00:28:40+00:00",
+      "published_timestamp": 1767832120.0
+    },
+    {
+      "title": "Securing the Grid: A Practical Guide to Cyber Analytics for Energy & Utilities",
+      "link": "https://www.databricks.com/blog/securing-grid-practical-guide-cyber-analytics-energy-utilities",
+      "description": "Secure the grid with Databricks: unify IT/OT telemetry for advanced ML threat detection, NERC CIP compliance, and save 50-70% on log retention.",
+      "source": "Databricks.com",
+      "type": "news",
+      "published": "2026-01-08T00:15:00+00:00",
+      "published_timestamp": 1767831300.0
+    },
+    {
+      "title": "Bayesian deep learning for probabilistic aquifer vulnerability and uncertainty prediction",
+      "link": "https://www.nature.com/articles/s41598-025-32612-8",
+      "description": "Groundwater is the planet’s largest distributed store of freshwater and a critical buffer against drought. Yet aquifers are still managed largely with static, deterministic vulnerability indices that ",
+      "source": "Nature.com",
+      "type": "alerts",
+      "published": "2026-01-08T00:00:00+00:00",
+      "published_timestamp": 1767830400.0
+    },
+    {
+      "title": "Cybersecurity Experts Report Surge In Credential‑Stuffing Attacks Targeting Online Casino Accounts",
+      "link": "https://www.hoover.org/research/cybersecurity-experts-report-surge-credential-stuffing-attacks-targeting-online-casino",
+      "description": "The annual average cost of cybercrime is predicted to hit more than $23 trillion in 2027, up from $8.4 trillion in 2022, according to data cited by Hoover Institution fellow Anne Neuberger.",
+      "source": "Hoover.org",
+      "type": "alerts",
+      "published": "2026-01-08T00:00:00+00:00",
+      "published_timestamp": 1767830400.0
+    }
+  ]
+}

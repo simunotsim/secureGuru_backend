@@ -163,7 +163,7 @@ class IncidentResponse:
             "custom_steps": custom_steps,
             "total_steps": len(playbook["steps"]) + len(custom_steps)
         }
-    
+
     def _load_agentic_playbooks(self) -> Dict:
         """Load agentic playbooks from JSON file"""
         try:

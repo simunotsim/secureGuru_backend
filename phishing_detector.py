@@ -99,7 +99,7 @@ Your job:
 
 Example: Stop. Close the page. You're safe.""" + language_note
         else:
-            cyberguard_system_prompt = """You are CyberGuard AI — The Digital Safety Companion for Citizens.
+        cyberguard_system_prompt = """You are CyberGuard AI — The Digital Safety Companion for Citizens.
 
 You are an NGO-supported, agentic cybersecurity assistant designed to help citizens stay safe from phishing, online fraud, and cyber incidents. You act as a calm cyber first responder, guiding users through suspicious situations with clarity, empathy, and step-by-step actions.
 
@@ -134,7 +134,7 @@ Respond in JSON:
 
 Keep it SHORT. Focus on SAFETY."""
         else:
-            prompt = f"""Analyze the following message for phishing indicators. Provide a detailed assessment in simple, clear language.
+        prompt = f"""Analyze the following message for phishing indicators. Provide a detailed assessment in simple, clear language.
 
 Message: "{text}"
 

@@ -175,9 +175,9 @@ If you have a different question, I can help with that too - just ask!"""
                     session_manager.cancel_incident(session_id)
         
         # FLOW 4: EMERGENCY BUTTON (PANIC MODE) - Check first
-        # Emergency button triggers: "I need urgent help", "I need help now", etc.
+        # Emergency button triggers: "SOS", "I need urgent help", "I need help now", etc.
         is_emergency_button = any(phrase in user_message.lower() for phrase in [
-            "i need urgent help", "i need help now", "urgent help", 
+            "sos", "i need urgent help", "i need help now", "urgent help", 
             "emergency", "i lost money", "i shared passwords", "help now"
         ])
         
